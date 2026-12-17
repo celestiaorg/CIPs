@@ -3,8 +3,6 @@
 **Date**: Wednesday, August 7th  
 **Duration**: 9 minutes 45 seconds  
 
-## Action Items
-
 ## Overview
 
 * Celestia Core Dev's Call 15 focused on working group updates and upcoming upgrades
